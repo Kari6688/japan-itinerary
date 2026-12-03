@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>Lock In</title>
+  <meta name="theme-color" content="#f7f5f1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Lock In" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app"></main>
+
+  <nav class="tabbar" id="tabbar">
+    <button data-tab="today" class="active">
+      <svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.2"/><path d="M11 7h9M11 17h9"/><circle cx="6" cy="17" r="2.2"/></svg>
+      <span>Today</span>
+    </button>
+    <button data-tab="food">
+      <svg viewBox="0 0 24 24"><path d="M5 3v8a3 3 0 0 0 6 0V3M8 3v18M17 21V3c-2.5 1.5-3.5 4-3.5 8h3.5"/></svg>
+      <span>Food</span>
+    </button>
+    <button data-tab="progress">
+      <svg viewBox="0 0 24 24"><path d="M3 18l6-6 4 4 8-8M15 8h6v6"/></svg>
+      <span>Progress</span>
+    </button>
+    <button data-tab="days">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1"/></svg>
+      <span>Days</span>
+    </button>
+  </nav>
+
+  <div id="sheet" class="sheet hidden"></div>
+  <div id="toast" class="toast"></div>
+  <input type="file" id="filepick" accept="image/*" hidden />
+  <input type="file" id="importpick" accept="application/json,.json" hidden />
+
+  <script src="app.js"></script>
+</body>
+</html>
